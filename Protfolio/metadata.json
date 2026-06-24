@@ -1,0 +1,6 @@
+{
+  "name": "Personal Portfolio",
+  "description": "Modern, premium, and fully responsive personal portfolio website for Shrutika Burde, a Computer Science Engineering Student.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

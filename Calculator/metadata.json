@@ -1,0 +1,6 @@
+{
+  "name": "TechNova Calculator",
+  "description": "Fast, Accurate, and User-Friendly Calculator with a modern dark theme and glassmorphism design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
